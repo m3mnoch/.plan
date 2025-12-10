@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary */
+  --color-gravix-slate: #1E293B;
+  --color-gravix-steel: #475569;
+  --color-gravix-charcoal: #0F172A;
+
+  /* Accent */
+  --color-gravix-red: #991B1B;
+  --color-gravix-red-hover: #7F1D1D;
+
+  /* Neutrals */
+  --color-gravix-gray-100: #F1F5F9;
+  --color-gravix-gray-200: #E2E8F0;
+  --color-gravix-gray-400: #94A3B8;
+
+  /* Functional */
+  --color-gravix-white: #FFFFFF;
+  --color-gravix-success: #166534;
+
+  /* Font Family */
+  --font-sans: 'Inter', 'SF Pro Display', system-ui, -apple-system, sans-serif;
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: var(--color-gravix-slate);
+  background-color: var(--color-gravix-white);
+}
+
+/* Typography utilities */
+.heading-hero {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.heading-section {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+.body-large {
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+/* Section label styling */
+.section-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-gravix-red);
+}
+
+/* Geometric pattern for hero */
+.hero-pattern {
+  background-image:
+    linear-gradient(rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.95)),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 50px,
+      rgba(71, 85, 105, 0.1) 50px,
+      rgba(71, 85, 105, 0.1) 51px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 50px,
+      rgba(71, 85, 105, 0.1) 50px,
+      rgba(71, 85, 105, 0.1) 51px
+    );
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-gravix-gray-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-gravix-steel);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gravix-slate);
+}
